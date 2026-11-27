@@ -12,15 +12,17 @@
 <symbol id="sound" viewBox="0 0 24 24"><path d="m11 4-6 5H2v6h3l6 5Zm4 4a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
 <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
 <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="keyboard" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h1m4 0h1m4 0h1M6 12h1m4 0h1m4 0h1M7 16h10"/></symbol>
+<symbol id="link-pairs" viewBox="0 0 24 24"><rect x="2" y="3" width="7" height="6" rx="2"/><rect x="15" y="15" width="7" height="6" rx="2"/><path d="M5 12v6h7m7-6V6h-7"/></symbol>
 <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
 </defs></svg>
 <aside class="sidebar">
 <a class="brand" href="#study" aria-label="Cụm từ, trang học"><span class="brand-icon"><svg><use href="#book"/></svg></span><span>cụm từ<span class="brand-dot">.</span><small>Học một chút, nhớ thật lâu</small></span></a>
 <div class="nav-label">GÓC HỌC CỦA BẠN</div>
-<nav aria-label="Điều hướng"><button data-view="study"><svg><use href="#cards"/></svg>Học & ôn tập</button><button data-view="quiz"><svg><use href="#check"/></svg>Trắc nghiệm</button><button data-view="library"><svg><use href="#list"/></svg>Sổ từ vựng<span class="nav-count">360</span></button><button data-view="saved"><svg><use href="#star"/></svg>Đã đánh dấu<span id="saved-count" class="nav-count">0</span></button></nav>
+<nav aria-label="Điều hướng"><button data-view="study"><svg><use href="#cards"/></svg>Học & ôn tập</button><button data-view="quiz"><svg><use href="#check"/></svg>Trắc nghiệm</button><button data-view="typing"><svg><use href="#keyboard"/></svg>Luyện gõ</button><button data-view="matching"><svg><use href="#link-pairs"/></svg>Ghép nối</button><button data-view="library"><svg><use href="#list"/></svg>Sổ từ vựng<span class="nav-count">360</span></button><button data-view="saved"><svg><use href="#star"/></svg>Đã đánh dấu<span id="saved-count" class="nav-count">0</span></button></nav>
 <div class="sidebar-bottom"><div class="small-book"><svg><use href="#book"/></svg></div><strong>Chậm mà chắc.</strong><p>10 cụm từ mỗi ngày.<br>Một bước nhỏ để tiến xa.</p><div class="storage-note">Tiến độ lưu trên trình duyệt này</div><div class="backup"><button id="export">Sao lưu</button><span>·</span><button id="import">Khôi phục</button><input id="import-file" type="file" accept="application/json" hidden></div></div>
 </aside>
 <div class="workspace"><header class="topbar"><span>Không gian học tập</span><span id="today-date"></span></header><main id="main"></main><footer>Không cần học hết hôm nay. Chỉ cần quay lại vào ngày mai.</footer></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="data.js"></script><script src="app.js"></script>
+<script src="data.js"></script><script src="practice.js"></script><script src="app.js"></script>
 </body></html>

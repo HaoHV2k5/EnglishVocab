@@ -24,3 +24,10 @@ Phát âm phụ thuộc giọng tiếng Anh được cài trên thiết bị. Kh
 `node tests/check.cjs`
 
 Kiểm tra dữ liệu, tìm kiếm, lịch ôn, thống kê hằng ngày, đánh dấu, dữ liệu khôi phục và trắc nghiệm.
+
+## Luyện gõ và ghép nối
+
+- Mục **Luyện gõ**: chọn Việt → Anh hoặc Anh → Việt, 10/20 câu, nhóm toàn bộ/đã học/đánh dấu/đến hạn. Bỏ qua chữ hoa, dấu câu và khoảng trắng thừa; nghĩa tiếng Việt nhận cả không dấu. Nhận một số biến thể và từ đồng nghĩa đã khai báo, không dùng dịch máy để chấm mọi cách diễn đạt. Có nút tự xác nhận đáp án tương đương.
+- Gợi ý, xem đáp án, nghe phát âm, đánh dấu và luyện lại câu chưa tự nhớ. Điểm là số câu đúng không dùng gợi ý. Kết quả buổi luyện giữ trong phiên trang, tải lại trang sẽ bắt đầu lại.
+- Mục **Ghép nối**: 5/8 cặp, loại trùng cụm từ và nghĩa trong mỗi lượt. Kéo thả hoặc chọn lần lượt ô Anh và ô Việt. Sai được thử lại; cặp đúng giữ trên bảng. Có thời gian hoàn thành, không đếm ngược.
+- Hai chế độ luyện tập không sửa lịch ôn thẻ ghi nhớ.
