@@ -1,0 +1,319 @@
+{
+  "newEntries": 700,
+  "distinct": 698,
+  "total": 1060,
+  "studyCards": 1043,
+  "studyDecks": {
+    "vocabulary700": 698,
+    "phrases360": 348
+  },
+  "mergedGroups": [
+    {
+      "en": "at least",
+      "vi": "ít nhất",
+      "ids": [
+        12,
+        291
+      ]
+    },
+    {
+      "en": "be interested in",
+      "vi": "quan tâm đến",
+      "ids": [
+        38,
+        231
+      ]
+    },
+    {
+      "en": "based on/upon",
+      "vi": "dựa trên",
+      "ids": [
+        54,
+        347
+      ]
+    },
+    {
+      "en": "a great deal of",
+      "vi": "rất nhiều",
+      "ids": [
+        67,
+        254
+      ]
+    },
+    {
+      "en": "complete with",
+      "vi": "đầy đủ",
+      "ids": [
+        93,
+        163
+      ]
+    },
+    {
+      "en": "work environment",
+      "vi": "môi trường làm việc",
+      "ids": [
+        121,
+        610
+      ]
+    },
+    {
+      "en": "would like to do",
+      "vi": "muốn làm",
+      "ids": [
+        130,
+        334
+      ]
+    },
+    {
+      "en": "at the same time",
+      "vi": "đồng thời",
+      "ids": [
+        135,
+        180
+      ]
+    },
+    {
+      "en": "attempt to do",
+      "vi": "cố gắng làm",
+      "ids": [
+        149,
+        265
+      ]
+    },
+    {
+      "en": "at no charge",
+      "vi": "miễn phí",
+      "ids": [
+        151,
+        780
+      ]
+    },
+    {
+      "en": "set up",
+      "vi": "lắp đặt",
+      "ids": [
+        158,
+        215
+      ]
+    },
+    {
+      "en": "along with",
+      "vi": "cùng với",
+      "ids": [
+        183,
+        311
+      ]
+    },
+    {
+      "en": "be associated with",
+      "vi": "liên quan đến",
+      "ids": [
+        192,
+        230
+      ]
+    },
+    {
+      "en": "right away",
+      "vi": "ngay lập tức",
+      "ids": [
+        331,
+        349
+      ]
+    },
+    {
+      "en": "put out",
+      "vi": "dập lửa",
+      "ids": [
+        332,
+        487
+      ]
+    },
+    {
+      "en": "expire",
+      "vi": "hết hạn, kết thúc",
+      "ids": [
+        369,
+        869
+      ]
+    },
+    {
+      "en": "reflect",
+      "vi": "phản ánh, thể hiện",
+      "ids": [
+        372,
+        694
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": 1,
+      "count": 50,
+      "first": "heavy-duty",
+      "last": "congestion"
+    },
+    {
+      "image": 2,
+      "count": 50,
+      "first": "exhibition",
+      "last": "fragile"
+    },
+    {
+      "image": 3,
+      "count": 50,
+      "first": "housekeeping",
+      "last": "approach"
+    },
+    {
+      "image": 4,
+      "count": 50,
+      "first": "wary",
+      "last": "dimension"
+    },
+    {
+      "image": 5,
+      "count": 50,
+      "first": "on the right foot",
+      "last": "work environment"
+    },
+    {
+      "image": 6,
+      "count": 50,
+      "first": "compact",
+      "last": "unload"
+    },
+    {
+      "image": 7,
+      "count": 50,
+      "first": "getaway",
+      "last": "scramble"
+    },
+    {
+      "image": 8,
+      "count": 50,
+      "first": "densely",
+      "last": "homey"
+    },
+    {
+      "image": 9,
+      "count": 50,
+      "first": "boast",
+      "last": "right"
+    },
+    {
+      "image": 10,
+      "count": 50,
+      "first": "revenue",
+      "last": "stimulating"
+    },
+    {
+      "image": 11,
+      "count": 50,
+      "first": "tryout",
+      "last": "streamer"
+    },
+    {
+      "image": 12,
+      "count": 50,
+      "first": "beverage",
+      "last": "disinfection"
+    },
+    {
+      "image": 13,
+      "count": 50,
+      "first": "come with",
+      "last": "referee"
+    },
+    {
+      "image": 14,
+      "count": 50,
+      "first": "commemorate",
+      "last": "on board"
+    }
+  ],
+  "duplicates": [
+    {
+      "en": "expire",
+      "positions": [
+        {
+          "image": 1,
+          "row": 9
+        },
+        {
+          "image": 11,
+          "row": 9
+        }
+      ]
+    },
+    {
+      "en": "reflect",
+      "positions": [
+        {
+          "image": 1,
+          "row": 12
+        },
+        {
+          "image": 7,
+          "row": 34
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "page": 3,
+      "row": 1,
+      "original": "adj. thuộc công việc gia đình",
+      "reason": "housekeeping là danh từ: công việc dọn dẹp/quản lý nhà cửa."
+    },
+    {
+      "page": 4,
+      "row": 42,
+      "original": "n. tài sản, vật sở hữu",
+      "reason": "individual: cá nhân, riêng lẻ; nghĩa trong ảnh lặp nhầm dòng possession."
+    },
+    {
+      "page": 8,
+      "row": 26,
+      "original": "adj. ảo, thực sự",
+      "reason": "virtual: ảo, gần như; thực sự tương ứng với actual."
+    },
+    {
+      "page": 10,
+      "row": 1,
+      "original": "n. doanh thu, lợi nhuận",
+      "reason": "revenue: doanh thu; profit mới là lợi nhuận."
+    },
+    {
+      "page": 11,
+      "row": 3,
+      "original": "adv. độc quyền, chỉ dành riêng",
+      "reason": "ensemble: nhóm nhạc/đoàn biểu diễn; ảnh bị lệch nghĩa các dòng 3–6."
+    },
+    {
+      "page": 11,
+      "row": 4,
+      "original": "n. mong muốn, khao khát",
+      "reason": "exclusively: trạng từ, độc quyền/chỉ dành riêng."
+    },
+    {
+      "page": 11,
+      "row": 5,
+      "original": "v. tiếp xúc, bộc lộ",
+      "reason": "desire: mong muốn/khao khát."
+    },
+    {
+      "page": 11,
+      "row": 6,
+      "original": "n. sự đóng góp, tiền quyên góp",
+      "reason": "expose: tiếp xúc/bộc lộ."
+    },
+    {
+      "page": 12,
+      "row": 36,
+      "original": "make for — bù đắp, đền bù",
+      "reason": "make for: đi về phía/góp phần tạo nên; bù đắp, đền bù tương ứng với make up for."
+    }
+  ],
+  "invalid": []
+}

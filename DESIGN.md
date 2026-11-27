@@ -64,7 +64,7 @@ Primary buttons are forest green with white text and a darker hover state. Secon
 ## Do's and Don'ts
 
 - Keep the current phrase and the learning action visually dominant.
-- Preserve source numbering and repeated phrases from the 360-item set.
+- Preserve all source positions; display duplicate English/meaning pairs as one card.
 - Keep progress claims tied to saved browser data and distinguish quizzes from scheduling changes.
 - Provide explicit text for errors, empty results and answer feedback.
 - Do not imply cross-device synchronization; backup and restore transfer local progress.
@@ -77,3 +77,11 @@ Two additional navigation destinations inherit the same study desk. Mobile navig
 Matching uses two columns with independent shuffled orders and five or eight distinct phrase/meaning pairs. Green selection and drop-target borders show the current interaction. Matched cards remain visible and disabled with a check mark. Incorrect pairs receive explicit text and a retry state. Native desktop dragging, touch-pointer dragging, and sequential button selection share the same matching rules. Buttons provide keyboard access without requiring drag gestures. Mobile keeps both columns side by side with wrapping text. There is no countdown.
 
 Verification: browser exercised both typing directions, accent-free Vietnamese, Enter submission, incorrect-answer feedback and retry. A native desktop drag matched a pair; sequential selection completed the board after an incorrect attempt. Mobile width had no horizontal overflow. Logic checks cover answer normalization, score guards, hints, distinct pairs, repeated drops and completion. No material issues remained in this bounded review.
+
+## Collection selector and phone layout
+A shared collection selector below the top bar switches between 700 new vocabulary entries, the original phrase deck and all combined cards. It resets current practice rounds while keeping stored progress. Desktop aligns its descriptive count to the right; mobile puts the count below a full-width control row. Post-merge counts are 698 new-deck cards, 348 original-deck cards and 1,043 combined cards. Source image/row and part of speech appear in library rows. Correction notes wrap across the meaning area.
+
+At phone widths, meanings span the remaining row width, actions stay next to the English headword, and long text wraps. At 360px and below, navigation keeps six text labels in two rows and omits their icons. Inputs and collection controls are at least 44px tall. The two-column match board remains usable at 320px. Browser validation at 320px and 390px found no horizontal document or control overflow; desktop was inspected at 1365px. The original learned item remained after switching back to the 360 deck. No material layout issues remain in the checked views.
+
+## Duplicate cards
+A merged card lists all matching source positions in the library and carries an explicit “Đã gộp” label. Selecting a collection sorts by its original source order, even for cards shared with the other collection. The selector distinguishes source line counts from study-card counts. Existing progress is migrated by stable source IDs without mutating the source catalog. Phone source references and long notes wrap without horizontal overflow; verified again at 320px after merging.
