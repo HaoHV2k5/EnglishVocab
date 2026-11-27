@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="vi">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#235c45"><meta name="description" content="Học và ôn tập 360 cụm từ tiếng Anh qua flashcard, trắc nghiệm và lịch ôn cá nhân."><title>Cụm từ — Học một chút, nhớ thật lâu</title><link rel="stylesheet" href="style.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#235c45"><meta name="description" content="Học và ôn tập 700 từ vựng và 360 cụm từ tiếng Anh qua flashcard, trắc nghiệm và lịch ôn cá nhân."><title>Cụm từ — Học một chút, nhớ thật lâu</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <!-- THESIS: a personal daily study desk for 360 supplied English phrases. OWN-WORLD: forest green, mint, white and ink, precise rules and generous study space. STORY: choose a short session, recall, reveal, rate, return when due. FIRST VIEWPORT: narrow navigation, main study card, slim daily-plan column. FORM: study planner, direction 4, seed 3f50165c. FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md -->
 <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -19,10 +19,10 @@
 <aside class="sidebar">
 <a class="brand" href="#study" aria-label="Cụm từ, trang học"><span class="brand-icon"><svg><use href="#book"/></svg></span><span>cụm từ<span class="brand-dot">.</span><small>Học một chút, nhớ thật lâu</small></span></a>
 <div class="nav-label">GÓC HỌC CỦA BẠN</div>
-<nav aria-label="Điều hướng"><button data-view="study"><svg><use href="#cards"/></svg>Học & ôn tập</button><button data-view="quiz"><svg><use href="#check"/></svg>Trắc nghiệm</button><button data-view="typing"><svg><use href="#keyboard"/></svg>Luyện gõ</button><button data-view="matching"><svg><use href="#link-pairs"/></svg>Ghép nối</button><button data-view="library"><svg><use href="#list"/></svg>Sổ từ vựng<span class="nav-count">360</span></button><button data-view="saved"><svg><use href="#star"/></svg>Đã đánh dấu<span id="saved-count" class="nav-count">0</span></button></nav>
+<nav aria-label="Điều hướng"><button data-view="study"><svg><use href="#cards"/></svg>Học & ôn tập</button><button data-view="quiz"><svg><use href="#check"/></svg>Trắc nghiệm</button><button data-view="typing"><svg><use href="#keyboard"/></svg>Luyện gõ</button><button data-view="matching"><svg><use href="#link-pairs"/></svg>Ghép nối</button><button data-view="library"><svg><use href="#list"/></svg>Sổ từ vựng<span id="total-count" class="nav-count">1060</span></button><button data-view="saved"><svg><use href="#star"/></svg>Đã đánh dấu<span id="saved-count" class="nav-count">0</span></button></nav>
 <div class="sidebar-bottom"><div class="small-book"><svg><use href="#book"/></svg></div><strong>Chậm mà chắc.</strong><p>10 cụm từ mỗi ngày.<br>Một bước nhỏ để tiến xa.</p><div class="storage-note">Tiến độ lưu trên trình duyệt này</div><div class="backup"><button id="export">Sao lưu</button><span>·</span><button id="import">Khôi phục</button><input id="import-file" type="file" accept="application/json" hidden></div></div>
 </aside>
-<div class="workspace"><header class="topbar"><span>Không gian học tập</span><span id="today-date"></span></header><main id="main"></main><footer>Không cần học hết hôm nay. Chỉ cần quay lại vào ngày mai.</footer></div>
+<div class="workspace"><header class="topbar"><span>Không gian học tập</span><span id="today-date"></span></header><section class="collection-bar" aria-label="Chọn bộ từ vựng"><label for="deck-choice">Bộ đang học<select id="deck-choice"><option value="vocabulary700">700 từ vựng mới</option><option value="phrases360">360 cụm từ ban đầu</option><option value="all">Tất cả 1.060 mục</option></select></label><p id="deck-summary"></p></section><main id="main"></main><footer>Không cần học hết hôm nay. Chỉ cần quay lại vào ngày mai.</footer></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="data.js"></script><script src="practice.js"></script><script src="app.js"></script>
+<script src="data.js"></script><script src="vocabulary700.js"></script><script src="practice.js"></script><script src="app.js"></script>
 </body></html>
