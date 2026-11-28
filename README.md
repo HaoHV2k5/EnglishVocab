@@ -1,6 +1,6 @@
-# Cụm từ mỗi ngày
+# EnglishVocab
 
-Ứng dụng học 360 cụm từ tiếng Anh được chép từ năm ảnh người dùng cung cấp. Giữ số thứ tự và vị trí nguồn của các mục lặp của tài liệu.
+Website học tiếng Anh với flashcard, luyện gõ hai chiều, trắc nghiệm và ghép nối. Dữ liệu gồm 700 mục từ vựng và 360 cụm từ từ ảnh tài liệu; sau gộp trùng còn 1.043 thẻ học. Giữ số thứ tự và vị trí nguồn để đối chiếu.
 
 ## Chạy trên máy
 
@@ -17,7 +17,7 @@ Không cần cài thư viện hoặc build. Các tệp trong dist là website ho
 - Tìm tiếng Anh, tiếng Việt không dấu và số thứ tự; lọc trạng thái.
 - Tiến độ lưu localStorage theo trình duyệt và địa chỉ web. Sao lưu/khôi phục qua JSON; không đồng bộ giữa thiết bị.
 
-Phát âm phụ thuộc giọng tiếng Anh được cài trên thiết bị. Không phải mọi ghi chú đồng nghĩa trong ảnh đều đã được nhập; dữ liệu chính gồm đủ 360 cụm từ và nghĩa.
+Phát âm phụ thuộc giọng tiếng Anh được cài trên thiết bị. Không phải mọi ghi chú đồng nghĩa trong ảnh đều đã được nhập; dữ liệu chính giữ đủ 1.060 dòng nguồn và nghĩa, gộp thành 1.043 thẻ học.
 
 ## Kiểm tra
 
@@ -42,3 +42,12 @@ Responsive được kiểm tra qua trình duyệt ở 320px, 390px và 1365px. T
 
 ## Gộp trùng và chuyển tiến độ
 Các thẻ trùng cả tiếng Anh và nghĩa được gộp; cùng từ nhưng nghĩa khác giữ riêng. Các biến thể nghĩa chỉ gần giống không tự gộp. SOURCE_WORDS giữ đủ 1.060 dòng và ID cũ; CANONICAL_ID chuyển ID trùng sang thẻ lâu nhất. Dấu sao được hợp, lượt ôn được cộng, hạn ôn lấy gần nhất, mức nhớ lấy cao nhất; danh sách từ mới hằng ngày loại trùng. Thao tác chuyển đổi lặp lại không cộng tiến độ hai lần và áp dụng cả khi khôi phục bản sao lưu cũ.
+
+## GitHub Pages
+
+Website: https://HaoHV2k5.github.io/EnglishVocab/
+
+- `main`: mã nguồn, dữ liệu, kiểm tra và tài liệu.
+- `gh-pages`: nội dung tĩnh từ `dist/`, được GitHub Pages phục vụ tại thư mục gốc.
+- Sau khi thay đổi và commit mã nguồn trên `main`, chạy `bash scripts/deploy-pages.sh` để cập nhật Pages. Cần quyền push repo qua Git/GitHub CLI đã đăng nhập.
+- GitHub Pages dùng URL khác với bản Sites. Muốn chuyển tiến độ, chọn **Sao lưu** trên web cũ, rồi **Khôi phục** trên web mới.
